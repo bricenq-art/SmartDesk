@@ -113,7 +113,7 @@
         "description": "Virus malware ransomware phishing hacked suspicious email security breach compromised account",
         "priority": "High",
         "steps": [
-            "Disconnect the affected device from the network.",
+            "If you suspect the device has been compromised, disconnect it from the network.",
             "Avoid opening suspicious files or links.",
             "Report the incident to IT security immediately.",
             "Preserve relevant error messages and evidence.",

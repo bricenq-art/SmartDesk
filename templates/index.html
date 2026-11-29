@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartDesk | Dashboard</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <a class="brand" href="/">SmartDesk</a>
+    <div class="nav-links">
+        <a href="/" class="active">Dashboard</a>
+        <a href="/tickets">Tickets</a>
+    </div>
+</nav>
+
+<main class="container">
+
+    <header class="page-header">
+        <span class="eyebrow">AI-ASSISTED IT SUPPORT</span>
+        <h1>How can we help you?</h1>
+        <p>Describe your technical issue to receive troubleshooting
+           recommendations.</p>
+    </header>
+
+    <section class="panel">
+
+        <h2>Describe your issue</h2>
+
+        {% if error %}
+            <div class="alert error">{{ error }}</div>
+        {% endif %}
+
+        <form method="POST" action="/">
+            <label for="description">Technical problem</label>
+
+            <textarea
+                id="description"
+                name="description"
+                rows="5"
+                minlength="5"
+                maxlength="2000"
+                placeholder="Example: My computer cannot connect to WiFi."
+                required>{{ description or '' }}</textarea>
+
+            <button type="submit">Analyze Issue</button>
+        </form>
+
+    </section>
+
+    {% if result %}
+    <section class="panel result-panel">
+
+        <h2>Recommended Solution</h2>
+
+        <div class="metadata">
+            <span class="tag">{{ result.category }}</span>
+            <span class="tag priority-{{ result.priority|lower }}">
+                {{ result.priority }} Priority
+            </span>
+            <span class="tag">
+                {{ result.confidence }}% Match
+            </span>
+        </div>
+
+        <h3>Troubleshooting Steps</h3>
+
+        <ol class="steps">
+            {% for step in result.steps %}
+                <li>{{ step }}</li>
+            {% endfor %}
+        </ol>
+
+        <p class="muted">
+            Recommendations are based on known technical issues.
+            The match score represents text similarity, not diagnostic certainty.
+        </p>
+
+        <form method="POST" action="/create-ticket">
+            <input type="hidden"
+                   name="description"
+                   value="{{ description }}">
+
+            <button type="submit">Create Support Ticket</button>
+        </form>
+
+    </section>
+    {% endif %}
+
+    <section class="panel">
+        <h2>Supported Issue Categories</h2>
+
+        <div class="category-grid">
+            <div>Networking</div>
+            <div>Performance</div>
+            <div>Hardware</div>
+            <div>Display</div>
+            <div>Account Access</div>
+            <div>Software</div>
+            <div>Printing</div>
+            <div>Audio</div>
+            <div>Storage</div>
+            <div>Cybersecurity</div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    SmartDesk &copy; 2026 | AI-Assisted IT Help Desk
+</footer>
+
+</body>
+</html>

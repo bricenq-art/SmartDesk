@@ -99,3 +99,19 @@ Pending student review and testing of the troubleshooting engine.
 The AI troubleshooting engine and knowledge base were generated. Classification accuracy and error handling are pending local verification.
 
 ---
+
+## Interaction 6 – Web Interface and Application Integration
+
+**AI-Generated Response:**
+
+ChatGPT developed the troubleshooting dashboard, integrated the machine learning engine with Flask, implemented support ticket creation and management routes, and provided a responsive dark-themed stylesheet. It also provided a manual testing checklist.
+
+**Student Modifications or Refinements:**
+
+Verified the troubleshooting engine through local command-line testing. Successfully classified a phishing email as Cybersecurity and a slow computer as Performance. Web interface review and testing are pending.
+
+**Final Implementation Result:**
+
+The troubleshooting engine was verified through two successful classification tests. The web interface and ticket management code were generated and are pending local verification.
+
+---

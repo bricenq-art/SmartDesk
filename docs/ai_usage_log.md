@@ -83,3 +83,19 @@ Pending student implementation and local testing.
 Initial application and database code generated. Successful execution pending local verification.
 
 ---
+
+## Interaction 5 – AI Troubleshooting Engine Development
+
+**AI-Generated Response:**
+
+ChatGPT provided a JSON-based troubleshooting knowledge base containing ten technical support categories. It also developed a Python troubleshooting engine using scikit-learn, TF-IDF vectorization, and cosine similarity. The implementation included input validation, priority assignment, similarity scoring, and fallback recommendations.
+
+**Student Modifications or Refinements:**
+
+Pending student review and testing of the troubleshooting engine.
+
+**Final Implementation Result:**
+
+The AI troubleshooting engine and knowledge base were generated. Classification accuracy and error handling are pending local verification.
+
+---

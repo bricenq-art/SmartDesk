@@ -1,0 +1,123 @@
+
+[
+    {
+        "category": "Networking",
+        "description": "WiFi wireless internet connection network disconnected cannot connect ethernet no internet",
+        "priority": "Medium",
+        "steps": [
+            "Verify that Wi-Fi or Ethernet is enabled.",
+            "Restart the computer and network adapter.",
+            "Check the router and network cables.",
+            "Run the Windows network troubleshooter.",
+            "Contact IT support if the problem persists."
+        ]
+    },
+    {
+        "category": "Performance",
+        "description": "Computer slow lagging freezing high CPU memory usage poor performance unresponsive",
+        "priority": "Medium",
+        "steps": [
+            "Open Task Manager using Ctrl + Shift + Esc.",
+            "Check CPU, memory, and disk usage.",
+            "Close unnecessary applications.",
+            "Disable unnecessary startup programs.",
+            "Restart the computer."
+        ]
+    },
+    {
+        "category": "Hardware",
+        "description": "Computer will not turn on power failure dead desktop laptop no power battery charging",
+        "priority": "High",
+        "steps": [
+            "Verify that the power cable is connected.",
+            "Check the electrical outlet.",
+            "Disconnect unnecessary external devices.",
+            "Check the power supply or charging adapter.",
+            "Contact IT support for hardware diagnostics."
+        ]
+    },
+    {
+        "category": "Display",
+        "description": "Monitor black screen no display flickering resolution graphics GPU blank screen",
+        "priority": "Medium",
+        "steps": [
+            "Verify that the monitor is powered on.",
+            "Check the HDMI or DisplayPort connection.",
+            "Verify the selected monitor input.",
+            "Restart the computer.",
+            "Check for graphics driver updates."
+        ]
+    },
+    {
+        "category": "Account Access",
+        "description": "Forgot password cannot login locked account sign in authentication credentials access denied",
+        "priority": "High",
+        "steps": [
+            "Verify the username and password.",
+            "Check whether Caps Lock is enabled.",
+            "Use the official password recovery option.",
+            "Contact the system administrator if locked out.",
+            "Never share your password with another person."
+        ]
+    },
+    {
+        "category": "Software",
+        "description": "Application program software crashing error installation update not opening failed launch",
+        "priority": "Medium",
+        "steps": [
+            "Restart the affected application.",
+            "Check for available software updates.",
+            "Restart the computer.",
+            "Use the application repair option if available.",
+            "Record any error messages for IT support."
+        ]
+    },
+    {
+        "category": "Printing",
+        "description": "Printer printing paper jam offline print queue document ink toner not printing",
+        "priority": "Low",
+        "steps": [
+            "Verify that the printer is powered on.",
+            "Check paper and ink or toner levels.",
+            "Verify the printer connection.",
+            "Check the print queue for stalled documents.",
+            "Run the printer troubleshooter."
+        ]
+    },
+    {
+        "category": "Audio",
+        "description": "Sound audio speakers headphones microphone no sound volume muted recording",
+        "priority": "Low",
+        "steps": [
+            "Check the system volume and mute settings.",
+            "Verify the selected audio input or output device.",
+            "Reconnect the audio device.",
+            "Run the audio troubleshooter.",
+            "Check for audio driver updates."
+        ]
+    },
+    {
+        "category": "Storage",
+        "description": "Disk storage full SSD hard drive space files cannot save low storage capacity",
+        "priority": "Medium",
+        "steps": [
+            "Check available storage in system settings.",
+            "Review unnecessary temporary files.",
+            "Back up important files.",
+            "Use the operating system storage cleanup utility.",
+            "Contact IT support if additional storage is required."
+        ]
+    },
+    {
+        "category": "Cybersecurity",
+        "description": "Virus malware ransomware phishing hacked suspicious email security breach compromised account",
+        "priority": "High",
+        "steps": [
+            "Disconnect the affected device from the network.",
+            "Avoid opening suspicious files or links.",
+            "Report the incident to IT security immediately.",
+            "Preserve relevant error messages and evidence.",
+            "Follow instructions from authorized IT personnel."
+        ]
+    }
+]

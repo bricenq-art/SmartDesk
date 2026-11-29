@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SmartDesk local application data
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.venv/
+.pytest_cache/

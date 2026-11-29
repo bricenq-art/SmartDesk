@@ -21,12 +21,11 @@ class TroubleshootingEngine:
             self.knowledge_base = json.load(file)
 
         self.vectorizer = TfidfVectorizer(
-    analyzer="char_wb",
-    ngram_range=(3, 5),
-    lowercase=True,
-    sublinear_tf=True
-)
-
+            analyzer="char_wb",
+            ngram_range=(3, 5),
+            lowercase=True,
+            sublinear_tf=True
+        )
         descriptions = [
             entry["description"]
             for entry in self.knowledge_base

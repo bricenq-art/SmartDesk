@@ -184,23 +184,33 @@ python -m pytest -v
 
 All 35 automated tests passed successfully with an execution time of 1.66 seconds. The results verified the application's core functionality, database operations, technical issue classification, input validation, and error handling.
 
+
 ## Screenshots
 
 ### Troubleshooting Dashboard
 
-![SmartDesk Dashboard](screenshots/dashboard.png)
+![SmartDesk Dashboard](screenshots/dashboard.PNG)
 
 ### AI Troubleshooting Recommendations
 
-![Troubleshooting Results](screenshots/troubleshooting.png)
+![Troubleshooting Results](screenshots/Troubleshooting.PNG)
+
+![Additional Troubleshooting Results](screenshots/troubleshooting2.PNG)
 
 ### Support Ticket Management
 
-![Ticket Management](screenshots/tickets.png)
+![Ticket Management](screenshots/tickets.PNG)
+
+### Command-Line Troubleshooting Engine
+
+![Engine Testing](screenshots/engine_testing.png)
 
 ### Automated Testing
 
+All 35 automated tests passed successfully in 1.66 seconds.
+
 ![Automated Testing](screenshots/automated_testing.png)
+
 
 ## Project Documentation
 
